@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "292717094428",
+    "project_id": "mazajik-78afa",
+    "storage_bucket": "mazajik-78afa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292717094428:android:f33a6f03394f65495e61d9",
+        "android_client_info": {
+          "package_name": "com.mazajik.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRy3NhgJTT2VQSfKBozF0e1TCybBK_Vfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292717094428:android:a4b03c9373d6b9cb5e61d9",
+        "android_client_info": {
+          "package_name": "com.mazajik.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRy3NhgJTT2VQSfKBozF0e1TCybBK_Vfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292717094428:android:e60d9734716b08615e61d9",
+        "android_client_info": {
+          "package_name": "com.mazajik.store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRy3NhgJTT2VQSfKBozF0e1TCybBK_Vfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

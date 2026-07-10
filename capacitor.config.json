@@ -1,0 +1,15 @@
+{
+  "appId": "com.mazajik.customer",
+  "appName": "مزاجيك",
+  "webDir": "dist/customer",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": true,
+      "backgroundColor": "#FE01AC",
+      "showSpinner": false,
+      "splashFullScreen": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+﻿node_modules/
+dist/
+.idea/
+.vercel/
+.env
+*.bak
+android/build/
+android/app/build/
+android/.gradle/
+.vercel
+.env*
+بيانات_التسليم.txt
